@@ -1,0 +1,16 @@
+{
+  "name": "abu-ahmed-furniture",
+  "version": "1.0.0",
+  "description": "furniture shop landing page",
+  "license": "ISC",
+  "author": "Ahmed Samir",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./CSS/output.css --minify",
+    "watch": "tailwindcss -i ./src/input.css -o ./CSS/output.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.1"
+  }
+}
